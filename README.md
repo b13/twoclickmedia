@@ -35,8 +35,10 @@ plugin.tx_twoclickmedia {
 
 ## Credits
 
-This extension was created by Daniel Gorges in 2021 for [b13 GmbH, Stuttgart](https://b13.com).
+Two Click Media was created by Daniel Gorges and is maintained by
+[b13 GmbH](https://b13.com/?utm_source=twoclickmedia&utm_medium=readme), Stuttgart, Germany.
 
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us
-deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure
-long-term performance, reliability, and results in all our code.
+[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you?utm_source=twoclickmedia&utm_medium=readme)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
