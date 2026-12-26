@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <xliff version="1.0">
-	<file>
+	<file source-language="en" datatype="plaintext" original="EXT:twoclickmedia/Resources/Private/Language/locallang.xlf">
 		<header>
 			<description>Language Labels for EXT:twoclickmedia</description>
 			<authorName>Daniel Gorges</authorName>
