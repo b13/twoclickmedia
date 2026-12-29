@@ -2,9 +2,9 @@
 	"name": "b13/twoclickmedia",
 	"type": "typo3-cms-extension",
 	"description": "Enable external youtube and vimeo videos only on click for TYPO3",
-	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=twoclickmedia",
+	"homepage": "https://b13.com/typo3-extensions/video?utm_source=packagist&utm_medium=referral&utm_campaign=twoclickmedia#two-click-media",
 	"support": {
-		"docs": "https://github.com/b13/twoclickmedia#readme",
+		"docs": "https://b13.com/typo3-extensions/video?utm_source=packagist&utm_medium=referral&utm_campaign=twoclickmedia#two-click-media",
 		"source": "https://github.com/b13/twoclickmedia",
 		"issues": "https://github.com/b13/twoclickmedia/issues"
 	},
